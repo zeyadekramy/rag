@@ -1,0 +1,53 @@
+Job Title: AI Developer Intern
+
+Location: Cairo, Egypt (Hybrid)
+Duration: 3–6 Months Internship
+Department: Artificial Intelligence / Machine Learning
+
+About the Role:
+We are looking for a highly motivated AI Developer Intern to join our AI team. The intern will work on building intelligent systems using Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and Machine Learning techniques. This role is ideal for candidates who are passionate about Generative AI and want hands-on experience building production-ready AI applications.
+
+Key Responsibilities:
+
+- Assist in developing AI-powered applications using LLMs and NLP techniques.
+- Implement Retrieval-Augmented Generation (RAG) pipelines.
+- Work with vector databases such as FAISS or Pinecone.
+- Develop and integrate AI models using Python.
+- Perform data preprocessing, cleaning, and feature engineering.
+- Evaluate model performance using appropriate metrics.
+- Optimize prompts and reduce hallucinations in LLM outputs.
+- Collaborate with backend and frontend teams to integrate AI systems into products.
+- Document experiments, findings, and technical workflows.
+
+Required Skills:
+
+- Strong knowledge of Python programming.
+- Basic understanding of Machine Learning concepts.
+- Familiarity with Natural Language Processing (NLP).
+- Experience with LLM frameworks such as LangChain or similar.
+- Understanding of embeddings and vector similarity search.
+- Knowledge of Git and version control.
+
+Preferred Qualifications:
+
+- Experience with Hugging Face models.
+- Familiarity with FAISS or other vector databases.
+- Experience working with APIs and backend frameworks (FastAPI, Flask).
+- Understanding of Transformer architecture.
+- Basic knowledge of Docker and deployment.
+
+What You Will Learn:
+
+- Building production-level AI systems.
+- Working with real-world datasets.
+- Implementing RAG pipelines.
+- Evaluating and optimizing LLM-based systems.
+- Deploying AI applications.
+
+Requirements:
+
+- Currently pursuing a degree in Computer Engineering, Computer Science, or related field.
+- Strong problem-solving skills.
+- Good communication skills.
+- Eagerness to learn and adapt to new AI technologies.
+
